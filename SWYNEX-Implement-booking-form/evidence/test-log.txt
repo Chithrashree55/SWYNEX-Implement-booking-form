@@ -1,0 +1,17 @@
+Node v24.24.0 | 2026-12-17T13:39:31.318Z
+Actual app.js with DOM/event/fetch/storage test doubles. No rendered browser claims.
+14/14 passed
+T01 PASS | Expected: Confirm booking; exact dataset values; no contact storage | Observed: HE-8A6C58D5 · Sample A (SERVICE-0001) on 18 Dec 2026 at 11:00 · ₹306. This is a local demo reservation.; 1 stored record; contact details absent.
+T02 PASS | Expected: 5 actionable messages and first-field focus; no booking | Observed: Choose a service from the list. | Choose an appointment date. | Select a service first, then choose its available time. | Enter a fictional customer name. | Enter a fictional email address.
+T03 PASS | Expected: Email-specific guidance; no booking | Observed: Enter a valid email, such as demo@example.com.
+T04 PASS | Expected: Date-specific error; no booking | Observed: Choose today or a future date.
+T05 PASS | Expected: Reject slot different from service data | Observed: Choose the available slot: 11:00.
+T06 PASS | Expected: Match original ID, name, price, duration and available slot | Observed: All 24 records and 5 supplied fields matched output.
+T07 PASS | Expected: Previous slot cleared and new supplied slot displayed | Observed: Old 11:00 reset; new 15:30 offered; missing selection rejected.
+T08 PASS | Expected: One confirmed record; duplicate rejected | Observed: This service and time are already booked in this browser. Choose another date or cancel the existing booking.
+T09 PASS | Expected: Date beyond 90 days rejected | Observed: Choose a date within the next 90 days.
+T10 PASS | Expected: Disable submit; clear guidance | Observed: Unable to load the supplied service data. Start the local HTTP server and refresh this page.
+T11 PASS | Expected: Clear all errors and confirm | Observed: Five errors cleared after corrections; successful booking.
+T12 PASS | Expected: Preselect exact supplied ID and show matching price | Observed: SERVICE-0024 preselected; ₹207; available 15:30.
+T13 PASS | Expected: No false confirmation; actionable message | Observed: Your browser could not save the booking. Enable local storage or try another browser.
+T14 PASS | Expected: Reject unrecognized service selection | Observed: Choose a service from the list.

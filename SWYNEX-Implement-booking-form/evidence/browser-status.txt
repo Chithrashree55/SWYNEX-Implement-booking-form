@@ -1,0 +1,4 @@
+Browser verification status: NOT RUN TO COMPLETION.
+The Playwright launch attempted on the execution host failed because /usr/bin/chromium pointed at an unavailable Chromium binary. Access to the previous local preview was restricted by the browser environment.
+The actual booking JavaScript was instead executed in a Node VM with DOM/event/fetch/storage doubles. See validation-results.csv and test-log.txt.
+Optional tests/validate.py can generate real browser screenshots and its own test matrix on a compatible machine. No screenshot or cross-browser result is claimed here.

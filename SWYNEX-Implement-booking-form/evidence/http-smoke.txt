@@ -1,0 +1,16 @@
+PASS HTTP 200 index.html (3451 bytes)
+PASS HTTP 200 services.html (2097 bytes)
+PASS HTTP 200 booking.html (4664 bytes)
+PASS HTTP 200 bookings.html (2137 bytes)
+PASS HTTP 200 assets/styles.css (15092 bytes)
+PASS HTTP 200 assets/app.js (12082 bytes)
+PASS HTTP 200 data/services.json (3338 bytes)
+PASS 24 JSON records match supplied mock JSON exactly.
+Original input SHA-256:
+5efabf76ea3a4928067c63ac315485586b9fcb83a87227c1b2af6222d3f925b6  data-dictionary(1).csv
+9638d7e4542a222ea63dd67bde67a6524578c3f0eba3104c9e2acfcf0fe76957  learning-guide(1).pdf
+a4bb5f5a91fec5cfa4da5c2d9618bc2eaf18a033a1a2909dfe6d0301366c85ad  mock-input(1).json
+54762f5756b35bad1bdd7c92c833b3102815a394fb45e88156f6e1cc32bde190  practice-data(1).csv
+4deaabc3f5fedaaf0b180bd3e148ad5244b6ed4ac1e2b8ebd7a19e3ac964c32d  submission-checklist(1).pdf
+efb63a236251c910919f879e29902eb1f508a424f8d93732e2dd5c2286907f6a  task-brief(1).pdf
+559469c6637a84f024cab3552f16cf0371316e75826635384aa369fcbcae8f7e  validation-template(1).csv
